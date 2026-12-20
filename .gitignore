@@ -1,0 +1,36 @@
+# Bağımlılıklar
+node_modules/
+
+# Derleme çıktıları
+dist/
+*.tsbuildinfo
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Android (üretilen derleme çıktıları; native kaynak kodlar depoda kalır)
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/.kotlin/
+src-tauri/gen/android/.tauri/
+src-tauri/gen/android/build/
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/app/src/main/assets/
+src-tauri/gen/android/app/src/main/jniLibs/
+src-tauri/gen/android/local.properties
+src-tauri/gen/android/tauri.settings.gradle
+
+# Yerel dosyalar
+.env
+.env.*
+*.local
+.DS_Store
+Thumbs.db
+
+# Geçici dosyalar
+*.log
+temp-*.png
+probe-*.png
+gif-frames/
+variant-frames/
+scene-out/

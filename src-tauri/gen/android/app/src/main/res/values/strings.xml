@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">"SesliNotlar"</string>
+    <string name="main_activity_title">"SesliNotlar"</string>
+    <string name="widget_small_description">Son notlar, tik kutusu ve yeni not düğmesi</string>
+    <string name="widget_full_description">Tüm notlar, daha büyük tam sayfa görünüm</string>
+</resources>

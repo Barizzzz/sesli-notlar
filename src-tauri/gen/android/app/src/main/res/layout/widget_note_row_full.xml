@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="6dp"
+    android:layout_marginBottom="4dp"
+    android:background="#FEF3C7">
+
+    <ImageView
+        android:id="@+id/widget_check"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:src="@drawable/ic_widget_check_empty"
+        android:contentDescription="Tamamlandı olarak işaretle" />
+
+    <TextView
+        android:id="@+id/widget_note_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:fontFamily="@font/caveat_regular"
+        android:textColor="#3F3208"
+        android:textSize="18sp"
+        android:maxLines="2"
+        android:ellipsize="end" />
+</LinearLayout>
