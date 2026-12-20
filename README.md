@@ -26,10 +26,10 @@ Vintage bir duvar saati kadranı, üzerinde canlı hava durumu sahnesi ve altın
 
 ## Kurulum (kullanıcılar için)
 
-Hazır kurulum dosyaları Releases bölümündedir:
+Hazır kurulum dosyaları [Releases](https://github.com/Barizzzz/sesli-notlar/releases/latest) bölümündedir:
 
-- **Windows**: `SesliNotlar_1.0.0_x64-setup.exe` (önerilen) veya `SesliNotlar_1.0.0_x64_en-US.msi`
-- **Android**: `SesliNotlar-android.apk` (arm64-v8a + armeabi-v7a)
+- **Windows**: [SesliNotlar_1.0.0_x64-setup.exe](https://github.com/Barizzzz/sesli-notlar/releases/download/v1.0.0/SesliNotlar_1.0.0_x64-setup.exe) (önerilen) veya [SesliNotlar_1.0.0_x64_en-US.msi](https://github.com/Barizzzz/sesli-notlar/releases/download/v1.0.0/SesliNotlar_1.0.0_x64_en-US.msi)
+- **Android**: [SesliNotlar-android.apk](https://github.com/Barizzzz/sesli-notlar/releases/download/v1.0.0/SesliNotlar-android.apk) (arm64-v8a + armeabi-v7a)
 
 Kurulum ve kullanım ayrıntıları: [docs/KURULUM.md](docs/KURULUM.md)
 
